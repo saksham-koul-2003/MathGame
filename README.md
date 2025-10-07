@@ -16,11 +16,7 @@ An engaging and educational game designed to teach Least Common Multiple (LCM) c
 - **Immediate Feedback**: Instant positive/negative reinforcement
 - **Scoring System**: Points, levels, and treasure collection
 
-### Interactive Elements
-- **Animated Multiples**: Numbers appear with smooth animations
-- **Sound Effects**: Audio feedback for correct/incorrect answers
-- **Visual Celebrations**: Confetti and treasure chest animations
-- **Hint System**: Helpful hints when students get stuck
+
 - **Keyboard Shortcuts**: Quick navigation for better user experience
 
 ## 🚀 How to Play
@@ -61,34 +57,8 @@ An engaging and educational game designed to teach Least Common Multiple (LCM) c
 
 ## 🎨 Design Philosophy
 
-### Kid-Friendly Elements
-- **Bright Colors**: Engaging color scheme with gradients
-- **Friendly Typography**: Easy-to-read fonts (Fredoka One, Open Sans)
-- **Smooth Animations**: Delightful micro-interactions
-- **Positive Reinforcement**: Encouraging feedback and celebrations
-- **Intuitive Interface**: Clear navigation and instructions
 
-### Educational Design
-- **Visual Learning**: Multiples displayed clearly
-- **Step-by-Step Process**: Guided learning approach
-- **Immediate Feedback**: Learn from mistakes instantly
-- **Progressive Challenge**: Appropriate difficulty curve
-- **Multiple Learning Styles**: Visual, auditory, and kinesthetic elements
 
-## 🎮 Game Controls
-
-### Mouse/Touch Controls
-- Click "Check Answer" to submit your answer
-- Click "New Question" for a fresh challenge
-- Click "Hint" for helpful guidance
-- Click "Reset Game" to start over
-- Click unlocked treasure chests for celebrations
-
-### Keyboard Shortcuts
-- **Enter**: Check your answer
-- **N**: New Question
-- **H**: Show Hint
-- **R**: Reset Game
 
 ## 📊 Scoring System
 
@@ -129,23 +99,6 @@ if (gameState.correctAnswers >= 5) {
 - **Engagement**: Captures student attention and interest
 - **Reinforcement**: Provides additional practice opportunities
 - **Technology Integration**: Modern, web-based learning tool
-
-## 🚀 Future Enhancements
-
-Potential improvements for the game:
-- **Multiple Topics**: Extend to HCF, fractions, decimals
-- **Multiplayer Mode**: Collaborative learning experiences
-- **Teacher Dashboard**: Progress tracking and analytics
-- **Customizable Content**: Teacher-created problem sets
-- **Accessibility Features**: Screen reader support, high contrast mode
-
-## 📱 Mobile Optimization
-
-The game is fully responsive and optimized for:
-- **Tablets**: Perfect for classroom use
-- **Smartphones**: Portable learning on any device
-- **Touch Screens**: Intuitive touch controls
-- **Different Orientations**: Works in portrait and landscape
 
 ## 🎯 Success Metrics
 
