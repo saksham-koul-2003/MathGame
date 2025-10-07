@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCM Treasure Hunt - Interactive Math Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🏴‍☠️ LCM Treasure Hunt 🏴‍☠️</h1>
+            <p>Find the Least Common Multiple to unlock treasure chests!</p>
+        </header>
+
+        <div class="game-stats">
+            <div class="stat-box">
+                <span class="stat-label">Score</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Level</span>
+                <span class="stat-value" id="level">1</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Treasures</span>
+                <span class="stat-value" id="treasures">0</span>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="question-container">
+                <h2>Find the LCM of these numbers:</h2>
+                <div class="numbers-display">
+                    <span class="number-box" id="num1">6</span>
+                    <span class="and-text">and</span>
+                    <span class="number-box" id="num2">8</span>
+                </div>
+            </div>
+
+            <div class="multiples-section">
+                <h3>Multiples of <span id="multiples-num1">6</span>:</h3>
+                <div class="multiples-container" id="multiples1"></div>
+                
+                <h3>Multiples of <span id="multiples-num2">8</span>:</h3>
+                <div class="multiples-container" id="multiples2"></div>
+            </div>
+
+            <div class="answer-section">
+                <h3>What is the LCM?</h3>
+                <div class="answer-input">
+                    <input type="number" id="answer-input" placeholder="Enter your answer" min="1">
+                    <button id="check-answer" class="check-btn">Check Answer</button>
+                </div>
+                <div class="feedback" id="feedback"></div>
+            </div>
+
+            <div class="treasure-area">
+                <div class="treasure-chest" id="treasure-chest">
+                    <div class="chest-lid"></div>
+                    <div class="chest-body"></div>
+                </div>
+                <p class="treasure-text">Solve correctly to unlock the treasure!</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="new-question" class="control-btn">New Question</button>
+            <button id="hint-btn" class="control-btn hint-btn">💡 Hint</button>
+            <button id="reset-game" class="control-btn">🔄 Reset Game</button>
+        </div>
+
+        <div class="instructions">
+            <h3>How to Play:</h3>
+            <ul>
+                <li>Find the multiples of both numbers</li>
+                <li>Look for the smallest number that appears in both lists</li>
+                <li>That's your LCM!</li>
+                <li>Get 5 correct answers to level up!</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="celebration" id="celebration">
+        <div class="confetti"></div>
+        <h2>🎉 Great Job! 🎉</h2>
+        <p>You found the treasure!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
